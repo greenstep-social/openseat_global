@@ -257,6 +257,10 @@ def index():
 def javascript():
     return site_file("app.js", "text/javascript")
 
+@app.get("/welcome.html", include_in_schema=False)
+def welcome_page():
+    return site_file("welcome.html", "text/html")
+    
 @app.get("/demo.html", include_in_schema=False)
 def demo_page():
     return site_file("demo.html", "text/html")
