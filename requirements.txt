@@ -1,5 +1,2 @@
-ultralytics
-opencv-python
 fastapi
 uvicorn
-numpy
